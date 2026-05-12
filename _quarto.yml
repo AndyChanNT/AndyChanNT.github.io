@@ -3,12 +3,16 @@ project:
   output-dir: docs
 
 website:
-  title: "temp_website"
+  title: "my_website"
+  favicon: favicon.png
   navbar:
+    logo: favicon.png
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - href: newpage.qmd
+        text: New
 
 format:
   html:
@@ -17,6 +21,7 @@ format:
       - brand
     css: styles.css
     toc: true
-
+    toc-depth: 3
+    toc-location: left
 
 

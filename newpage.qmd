@@ -1,0 +1,5 @@
+---
+title: "NewPage"
+---
+
+This is a new page.
